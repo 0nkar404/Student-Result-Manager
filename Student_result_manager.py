@@ -1,0 +1,20 @@
+student = {}
+
+while True:
+    print (f"1. Add Student")
+    print (f"2. View Status")
+    print (f"3. Check Result")
+    print (f"4. Exit...")
+
+    choice = input("Enter Your Choice")
+
+ 
+   #Add Student 
+
+    if choice == "1":
+        name = input ("Enter Student Name: ")
+        marks = int(input("Enter Student Mark: "))
+        student[name] = marks
+        print(f"{name} ~ Successfully Added")
+
+    
