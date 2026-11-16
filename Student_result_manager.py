@@ -33,7 +33,7 @@ while True:
             marks = student[name]
 
             print(f"{name}'s Marks: {student[name]}")
-            
+
             if marks >= 40:
                 print ("Pass")
             else:
@@ -42,4 +42,11 @@ while True:
         else:
             print(f"No record found for '{name}'.")
 
+    # 4. Exit program
+    elif choice == "4":
+        print("Exiting program. Goodbye!")
+        break
+        
+    else:
+        print("Invalid choice! Please select 1, 2, 3, or 4.")
     
