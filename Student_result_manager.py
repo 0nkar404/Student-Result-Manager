@@ -17,4 +17,11 @@ while True:
         student[name] = marks
         print(f"{name} ~ Successfully Added")
 
-    
+    # View students
+    elif choice == "2":
+        if not student:
+            print("No student records found.")
+        else:
+            print("\n--- Student Marks List ---")
+            for name, marks in student.items():
+                print(f"{name}: {marks}")
