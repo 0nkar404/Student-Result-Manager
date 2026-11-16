@@ -25,3 +25,11 @@ while True:
             print("\n--- Student Marks List ---")
             for name, marks in student.items():
                 print(f"{name}: {marks}")
+
+    # 3. Check individual result
+    elif choice == "3":
+        name = input("Enter student name to check result: ")
+        if name in student:
+            print(f"{name}'s Marks: {student[name]}")
+        else:
+            print(f"No record found for '{name}'.")
