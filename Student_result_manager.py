@@ -30,6 +30,16 @@ while True:
     elif choice == "3":
         name = input("Enter student name to check result: ")
         if name in student:
+            marks = student[name]
+
             print(f"{name}'s Marks: {student[name]}")
+            
+            if marks >= 40:
+                print ("Pass")
+            else:
+                print ("Fail")
+            
         else:
             print(f"No record found for '{name}'.")
+
+    
