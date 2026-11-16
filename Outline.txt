@@ -1,0 +1,12 @@
+Conditional 
+Loops
+Dictionary
+
+CURD operation
+
+Teacher Admin :
+
+1 - Add Student 
+2 - View all Student 
+3 - Check 
+4 - Exit
