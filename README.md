@@ -19,7 +19,6 @@ A Python-based application for managing student records and checking academic re
 - User Input
 
 
-
 ## Result Criteria
 
 - **Pass:** Marks greater than or equal to 40.
@@ -27,4 +26,4 @@ A Python-based application for managing student records and checking academic re
 
 ## Storage
 
-Student records are stored temporarily in a Python dictionary. Records are not permanently saved after the program exits.
+**Student records are stored temporarily in a Python dictionary. Records are not permanently saved after the program exits.**
