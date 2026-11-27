@@ -1,10 +1,10 @@
-Conditional 
-Loops
-Dictionary
+• Conditional 
+• Loops
+• Dictionary
 
-CURD operation
+- CURD operation
 
-Teacher Admin :
+- Teacher Admin :
 
 1 - Add Student 
 2 - View all Student 
